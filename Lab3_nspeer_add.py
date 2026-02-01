@@ -17,3 +17,8 @@ camping_list.append('lanterns')
 # Sort list reversed alphabetically
 camping_list.sort()
 camping_list.reverse()
+
+# Print modified list
+print('\nWe added five more items, here is the new list:')
+for item in camping_list:
+    print(f'{item}')
