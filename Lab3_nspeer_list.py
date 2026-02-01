@@ -10,3 +10,6 @@ camping_list = ['tent', 'blankets', 'bug spray', 'water bottles', 'lighter', 'fi
 
 # Print the number of items in list
 print(f'There are {len(camping_list)} items in our camping list.')
+
+# Sort the list alphabetically
+camping_list.sort()
