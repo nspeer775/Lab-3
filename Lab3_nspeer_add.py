@@ -6,3 +6,10 @@ Add to a list
 """
 
 from Lab3_nspeer_list import camping_list
+
+# Append 5 items to camping list
+camping_list.append('cooler')
+camping_list.append('ice')
+camping_list.append('frizbee')
+camping_list.append('clothes')
+camping_list.append('lanterns')
