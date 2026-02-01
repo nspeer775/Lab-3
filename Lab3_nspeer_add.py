@@ -13,3 +13,7 @@ camping_list.append('ice')
 camping_list.append('frizbee')
 camping_list.append('clothes')
 camping_list.append('lanterns')
+
+# Sort list reversed alphabetically
+camping_list.sort()
+camping_list.reverse()
