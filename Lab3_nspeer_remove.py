@@ -10,3 +10,8 @@ from Lab3_nspeer_replace import camping_list
 # Remove binoculars from the list
 camping_list.remove('binoculars')
 
+print(f'\nWe decided not to bring the binoculars.\n\nHere is the final list:')
+
+# Print resulting list
+for items in camping_list:
+    print(items)
