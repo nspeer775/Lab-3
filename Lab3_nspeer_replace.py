@@ -7,3 +7,5 @@ Replace an item in a list
 
 from Lab3_nspeer_add import camping_list
 
+# Replace 7th item from the list
+camping_list[6] = 'binoculars'
