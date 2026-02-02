@@ -9,3 +9,11 @@ from Lab3_nspeer_add import camping_list
 
 # Replace 7th item from the list
 camping_list[6] = 'binoculars'
+
+print(f'\nLet\'s bring binoculars instead of the frizbee!\n')
+print(f'The first 6 items of the new list are:')
+
+# Print items that come before binoculars
+for items in camping_list[0:6]:
+    print(items)
+
