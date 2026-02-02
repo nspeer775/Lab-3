@@ -15,3 +15,6 @@ print(f'\nWe decided not to bring the binoculars.\n\nHere is the final list:')
 # Print resulting list
 for items in camping_list:
     print(items)
+
+# Print number of items in final list
+print(f'\nThere are {len(camping_list)} items in our list.\nHappy camping!')
