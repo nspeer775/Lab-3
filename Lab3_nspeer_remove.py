@@ -5,3 +5,5 @@ Remove an item from a list
 2/1/26
 """
 
+from Lab3_nspeer_replace import camping_list
+
