@@ -7,3 +7,6 @@ Remove an item from a list
 
 from Lab3_nspeer_replace import camping_list
 
+# Remove binoculars from the list
+camping_list.remove('binoculars')
+
