@@ -17,3 +17,6 @@ print(f'The first 6 items of the new list are:')
 for items in camping_list[0:6]:
     print(items)
 
+# Print binoculars in slice notation
+print(f'\nThe 7th item is the {camping_list[6]}.')
+
