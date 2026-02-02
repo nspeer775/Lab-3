@@ -20,3 +20,7 @@ for items in camping_list[0:6]:
 # Print binoculars in slice notation
 print(f'\nThe 7th item is the {camping_list[6]}.')
 
+# Print the items after binoculars
+print(f'\nThe last 8 items are:')
+for items in camping_list[7:]:
+    print(items)
